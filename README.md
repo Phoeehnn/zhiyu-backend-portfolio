@@ -2,19 +2,19 @@
 
 一个作者把帖子改成私密，已经缓存了标题的首页该怎么办？200 个人同时打开一张冷页，数据库需要算 200 遍吗？一万人给同一篇帖子点赞，能不能少写几次，最后一个赞也不漏？这份 Java 后端作品集围绕这些问题，展示知屿的架构、真实页面操作和可核对的测量结果。
 
-平台覆盖内容发布、关注流、搜索、互动、评论与实时竞价。项目基于开源「知光」整理与实践。这里收录本地回归、压测数据和演示，服务端和前端实现可从原项目阅读。[Yager 后端](https://github.com/Yager-42/zhiguang_be) · [Yager 前端](https://github.com/Yager-42/zhiguang_fe) · [原版知光后端](https://github.com/G-Pegasus/zhiguang_be)
+平台覆盖内容发布、关注流、搜索、互动、评论与实时竞价。知屿基于以下开源项目整理与实践。这里收录本地回归、压测数据和演示，服务端和前端实现可从原项目阅读。[Yager 后端](https://github.com/Yager-42/zhiguang_be) · [Yager 前端](https://github.com/Yager-42/zhiguang_fe) · [上游原版后端](https://github.com/G-Pegasus/zhiguang_be)
 
 **技术栈**　Java 21 · Spring Boot 3.5 · Spring Security · MyBatis · MySQL · Redis · Kafka · Canal · Cassandra · Elasticsearch · Caffeine · MinIO · WebSocket
 
 ## 三段演示
 
-三段视频均录自备份恢复后的真实前端，有中文字幕。点击画面或片名可打开 MP4。
+三段视频节选自备份恢复后的真实前端录屏，画面聚焦操作区域，并配有知屿片头标识和中文字幕。点击画面或片名可打开 MP4。
 
 | 管理个人收藏夹 | 把帖子改为私密 | 翻到关注流最后一页 |
 | --- | --- | --- |
 | [![收藏夹操作画面](media/favorites.jpg)](media/favorites.mp4) | [![帖子可见性操作画面](media/visibility.jpg)](media/visibility.mp4) | [![关注流翻页画面](media/follow-feed.jpg)](media/follow-feed.mp4) |
-| [观看 · 23 秒](media/favorites.mp4) | [观看 · 29 秒](media/visibility.mp4) | [观看 · 21 秒](media/follow-feed.mp4) |
-| 建夹、移帖、删夹。帖子回到默认夹，同一篇帖子的收藏数一直是 1。 | 先在匿名首页和读者搜索中找到帖子。作者改为私密后，重新打开两个入口，旧标题消失。 | 一位作者发了 25 篇。首页取 20 篇，点一次“加载更多”，按首页返回的游标取回最后 5 篇。 |
+| [观看 · 18 秒](media/favorites.mp4) | [观看 · 19 秒](media/visibility.mp4) | [观看 · 13 秒](media/follow-feed.mp4) |
+| 建夹、移帖、删夹。帖子回到默认夹，卡片加载完成后，收藏数仍是 1。 | 先在匿名首页和读者搜索中找到帖子。作者改为私密后，重新打开两个入口，旧标题消失。 | 一位作者发了 25 篇。首页取 20 篇，点一次“加载更多”，按首页返回的游标取回最后 5 篇。 |
 
 ## 架构
 
