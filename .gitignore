@@ -1,0 +1,12 @@
+# Local runs and private deployment material
+__pycache__/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.bundle
+*.dump
+*.sqlite*
+*.zip
+*.log
